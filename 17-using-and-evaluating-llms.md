@@ -60,7 +60,7 @@ The instruction can reduce ambiguity, but the model may still omit or invent det
 
 RAG is useful when information changes or comes from private documents. It improves access to evidence but does not guarantee a grounded answer. Check retrieval quality, document permissions, citation accuracy, and whether the answer is actually supported by the retrieved text.
 
-For a full implementation path, continue with [RAG data and embeddings](17-rag-data-and-embeddings.md), [vector stores and retrieval](18-vector-stores-and-retrieval.md), [building a RAG pipeline](19-building-a-rag-pipeline.md), and [evaluating and operating RAG](20-evaluating-and-operating-rag.md).
+For a full implementation path, continue with [RAG data and embeddings](18-rag-data-and-embeddings.md), [vector stores and retrieval](19-vector-stores-and-retrieval.md), [building a RAG pipeline](20-building-a-rag-pipeline.md), and [evaluating and operating RAG](21-evaluating-and-operating-rag.md).
 
 ## 4. How to Evaluate an LLM Task
 

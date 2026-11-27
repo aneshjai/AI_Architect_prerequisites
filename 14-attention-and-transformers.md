@@ -72,9 +72,9 @@ A transformer is not automatically an LLM: the architecture can be small or used
 
 ## 7. Companion Example
 
-The [token-and-attention example](examples/04_tokens_and_attention.py) uses a tiny whitespace vocabulary and random PyTorch weights to show token IDs, tensor shapes, and a causal attention mask. It is a mechanics demonstration, not a trained language model and not intended to generate useful text.
+The [token-and-attention example](examples/05_tokens_and_attention.py) uses a tiny whitespace vocabulary and random PyTorch weights to show token IDs, tensor shapes, and a causal attention mask. It is a mechanics demonstration, not a trained language model and not intended to generate useful text.
 
-After this chapter, continue to the [tiny language-model lab](16-tiny-language-model-lab.md) to train a small next-character predictor with a causal transformer block.
+After this chapter, continue to the [tiny language-model lab](15-tiny-language-model-lab.md) to train a small next-character predictor with a causal transformer block.
 
 ## Review
 

@@ -4,7 +4,7 @@
 
 By the end, you should be able to explain how a model can train without human-provided task labels, trace a masked-token example, distinguish pretraining from fine-tuning, and identify limits of learned representations.
 
-Companion code: [Unlabeled-learning examples](examples/02_unlabeled_learning.py).
+Companion code: [Unlabeled-learning examples](examples/03_unlabeled_learning.py).
 
 ## 1. The Practical Problem
 

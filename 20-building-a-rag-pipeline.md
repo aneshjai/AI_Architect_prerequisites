@@ -47,7 +47,7 @@ This instruction helps communicate the intended behavior, but it does not guaran
 
 ## 3. Small Local Demonstration
 
-Run [the offline RAG retrieval demo](examples/06_rag_retrieval_demo.py). It splits a tiny built-in corpus, builds TF-IDF vectors, filters chunks by metadata, ranks them by cosine similarity, and assembles a prompt with source labels.
+Run [the offline RAG retrieval demo](examples/07_rag_retrieval_demo.py). It splits a tiny built-in corpus, builds TF-IDF vectors, filters chunks by metadata, ranks them by cosine similarity, and assembles a prompt with source labels.
 
 TF-IDF is a sparse lexical representation, not a dense semantic embedding model, and the script does not call an LLM. It isolates the retrieve-and-prepare-context part so you can inspect every result. A production RAG system can replace the in-memory matrix with a dense embedding model and persistent vector store while retaining the same high-level stages.
 

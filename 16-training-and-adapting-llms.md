@@ -9,6 +9,9 @@ Many generative LLMs are **pretrained** on large collections of text using self-
 $$
 L(\theta) = -\frac{1}{T}\sum_{t=1}^{T} \log p_\theta(x_t \mid x_{<t})
 $$
+Continue to the [RAG chapters](18-rag-data-and-embeddings.md) for chunking, embeddings, vector stores, retrieval, and evaluation.
+
+
 
 Here $\theta$ represents learned parameters, and $x_{<t}$ means the tokens before position $t$. The negative log probability is a cross-entropy loss: the model is penalized when it assigns low probability to the actual next token.
 
@@ -49,7 +52,7 @@ These methods use preference data as an imperfect proxy for desired behavior. Th
 
 Use retrieval when the task needs current or source-grounded knowledge. Consider fine-tuning for repeated behavior or format changes. The two can be combined. Neither is a substitute for evaluation or access controls.
 
-Continue to the [RAG chapters](17-rag-data-and-embeddings.md) for chunking, embeddings, vector stores, retrieval, and evaluation.
+Continue to the [RAG chapters](18-rag-data-and-embeddings.md) for chunking, embeddings, vector stores, retrieval, and evaluation.
 
 ## Review
 

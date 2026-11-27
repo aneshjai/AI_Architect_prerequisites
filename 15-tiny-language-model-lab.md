@@ -11,7 +11,7 @@ Know the basics of Python, tensors, embeddings, neural-network layers, cross-ent
 Install PyTorch for your system using the [official selector](https://pytorch.org/get-started/locally/). From this folder, run:
 
 ```bash
-python3 examples/05_tiny_language_model.py
+python3 examples/06_tiny_language_model.py
 ```
 
 The script uses a tiny built-in corpus and downloads no model or dataset.

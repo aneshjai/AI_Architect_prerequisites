@@ -4,7 +4,7 @@
 
 By the end, you should be able to describe the agent-environment loop, explain rewards and policies, distinguish reinforcement learning from supervised learning, and recognize when experimentation is unsafe or unnecessarily complex.
 
-Companion code: [Q-learning example](examples/03_q_learning.py).
+Companion code: [Q-learning example](examples/04_q_learning.py).
 
 ## 1. The Practical Problem
 

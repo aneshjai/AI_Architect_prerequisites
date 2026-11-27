@@ -4,7 +4,7 @@
 
 By the end, you should be able to describe what makes a learning task unsupervised, name common task types, interpret a clustering result cautiously, and choose useful checks when there are no known answers.
 
-Companion code: [Unlabeled-learning examples](examples/02_unlabeled_learning.py).
+Companion code: [Unlabeled-learning examples](examples/03_unlabeled_learning.py).
 
 ## 1. The Practical Problem
 

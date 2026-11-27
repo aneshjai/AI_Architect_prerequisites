@@ -12,36 +12,37 @@ Know basic Python: variables, functions, loops, lists, dictionaries, and imports
 
 ## Core Route
 
-Follow the stages in order. Each checkpoint is a quick explanation or action that shows whether the next step will make sense. Revisit a chapter when a checkpoint is difficult; perfect memorization is not required.
+Start with the AI/ML overview, then study the common learning paradigms before neural-network architectures. Each checkpoint is a quick test of readiness, not a requirement to memorize every equation.
 
 | Stage | Learn | Checkpoint before continuing |
 | --- | --- | --- |
 | 1. Frame the problem | [AI and ML basics](01-ai-and-problem-framing.md): features, targets, models, learning signals, training, and inference | Explain what information a model receives, what it predicts, and what feedback it learns from |
 | 2. Represent data | [Data and essential math](02-data-and-math.md): vectors, matrices, tensor shapes, weighted sums, scaling, gradients | Read a tensor shape and explain how a feature's weight changes a prediction |
-| 3. Learn from examples | [Supervised learning](06-supervised-learning.md): regression, classification, baseline models, and model choice | Given a task and labeled examples, identify the target and choose regression or classification |
+| 3. Learn from examples | [Supervised learning](03-supervised-learning.md): regression, classification, baseline models, and model choice | Given a task and labeled examples, identify the target and choose regression or classification |
 | 4. Check whether learning worked | [Evaluation and generalization](04-evaluation-and-generalization.md): train/validation/test, leakage, bias-variance, metrics, and calibration | Explain why the test set is held back and choose a metric based on error costs |
-| 5. Understand neural networks | [Neural networks and training](03-neural-networks-and-training.md): layers, activations, logits, losses, gradients, optimizers | Describe one training step from prediction through parameter update |
-| 6. Practice with PyTorch | [PyTorch implementation checkpoint](../AI_Architect-1_coreAI/README.md): foundations, first network, tensors, and training-loop stages | Run a small supervised model and identify its input shape, loss, gradients, and optimizer; image/CNN stages are optional here |
-| 7. Represent language as data | [Language-model foundations](12-language-model-foundations.md): tokens, IDs, embeddings, sequences, context, and next-token prediction | Explain how text becomes token IDs and how each context can pair with its next-token target |
-| 8. Learn from raw text | [Self-supervised learning](09-self-supervised-learning.md): training targets created from the data itself | Explain why next-token prediction is self-supervised rather than manually labeled |
-| 9. Understand the architecture | [Attention and transformers](13-attention-and-transformers.md): query/key/value, causal masks, positions, transformer blocks | Explain why causal attention masks future tokens |
-| 10. Train a small language model | [Tiny language-model lab](16-tiny-language-model-lab.md): next-token loss, attention, validation, generation | Run the toy model and explain what its training and validation losses do and do not prove |
-| 11. Scale the idea to LLMs | [Training and adapting LLMs](14-training-and-adapting-llms.md): pretraining, fine-tuning, preference alignment, retrieval vs training | Distinguish pretraining, fine-tuning, prompting, and retrieval |
-| 12. Call and test an LLM | [Using and evaluating LLMs](15-using-and-evaluating-llms.md): inference, API request/response, prompting, decoding, evaluation, limitations | Describe a model request, protect credentials, handle failure, and explain why fluent output is not proof of correctness |
-| 13. Prepare knowledge for RAG | [RAG data and embeddings](17-rag-data-and-embeddings.md): parsing, chunks, metadata, sparse/dense embeddings | Trace a source document into chunks and explain what an embedding represents |
-| 14. Retrieve evidence | [Vector stores and retrieval](18-vector-stores-and-retrieval.md): vector stores, similarity, filters, hybrid search, reranking | Explain how a query retrieves candidate chunks and why similarity is not a truth score |
-| 15. Assemble the RAG application | [Building a RAG pipeline](19-building-a-rag-pipeline.md): indexing, retrieval, prompt assembly, citations | Trace a user question through retrieval to a cited response |
-| 16. Evaluate and operate RAG | [Evaluating and operating RAG](20-evaluating-and-operating-rag.md): Recall@k, answer grounding, security, freshness, monitoring | Diagnose whether a failure came from retrieval, generation, citations, or permissions |
+| 5. Explore without labels | [Unsupervised learning](05-unsupervised-learning.md): clustering, dimensionality reduction, and anomaly detection | Explain what a cluster represents and why it is not automatically a true category |
+| 6. Combine a few labels with more data | [Semi-supervised learning](06-semi-supervised-learning.md): labeled and unlabeled examples for one task | Explain pseudo-labeling and why incorrect pseudo-labels can reinforce errors |
+| 7. Learn targets from raw data | [Self-supervised learning](07-self-supervised-learning.md): construct training targets from the input itself | Explain how next-token targets can be created without manual labels |
+| 8. Learn from actions | [Reinforcement learning](08-reinforcement-learning.md): states, actions, rewards, and sequential decisions | Describe the agent-environment loop and why reward design matters |
+| 9. Choose a learning approach | [Choosing a learning approach](09-choosing-a-learning-approach.md): compare feedback types and model choices | Given a task and its feedback, justify a suitable starting approach |
+| 10. Understand neural networks | [Neural networks and training](10-neural-networks-and-training.md): layers, activations, logits, losses, gradients, optimizers | Describe one training step from prediction through parameter update |
+| 11. Practice with PyTorch | [PyTorch implementation checkpoint](11-pytorch-implementation-checkpoint.md): first network, tensors, and training loop | Run a small supervised model and identify its input shape, loss, gradients, and optimizer; image/CNN stages are optional |
+| 12. Learn classical NLP | [NLP foundations](12-nlp-foundations.md): text tasks, normalization, bag-of-words, n-grams, TF-IDF, and sequence intuition | Explain how a message becomes lexical features and why TF-IDF is not a semantic embedding |
+| 13. Represent language for LMs | [Language-model foundations](13-language-model-foundations.md): tokens, IDs, embeddings, sequences, context, and next-token prediction | Explain how text becomes token IDs and how a context is paired with its next-token target |
+| 14. Understand transformer architecture | [Attention and transformers](14-attention-and-transformers.md): query/key/value, causal masks, positions, transformer blocks | Explain why causal attention masks future tokens |
+| 15. Train a small language model | [Tiny language-model lab](15-tiny-language-model-lab.md): next-token loss, attention, validation, generation | Run the toy model and explain what its training and validation losses do and do not prove |
+| 16. Scale the idea to LLMs | [Training and adapting LLMs](16-training-and-adapting-llms.md): pretraining, fine-tuning, preference alignment, retrieval vs training | Distinguish pretraining, fine-tuning, prompting, and retrieval |
+| 17. Call and test an LLM | [Using and evaluating LLMs](17-using-and-evaluating-llms.md): inference, API request/response, prompting, decoding, evaluation, limitations | Describe a model request, protect credentials, handle failure, and explain why fluent output is not proof of correctness |
+| 18. Prepare knowledge for RAG | [RAG data and embeddings](18-rag-data-and-embeddings.md): parsing, chunks, metadata, sparse/dense embeddings | Trace a source document into chunks and explain what an embedding represents |
+| 19. Retrieve evidence | [Vector stores and retrieval](19-vector-stores-and-retrieval.md): vector stores, similarity, filters, hybrid search, reranking | Explain how a query retrieves candidate chunks and why similarity is not a truth score |
+| 20. Assemble the RAG application | [Building a RAG pipeline](20-building-a-rag-pipeline.md): indexing, retrieval, prompt assembly, citations | Trace a user question through retrieval to a cited response |
+| 21. Evaluate and operate RAG | [Evaluating and operating RAG](21-evaluating-and-operating-rag.md): Recall@k, answer grounding, security, freshness, monitoring | Diagnose whether a failure came from retrieval, generation, citations, or permissions |
 
-### Supporting ML Topics
+Stages 5–9 complete the introductory survey of ML learning paradigms before the course turns to model architectures. For a direct LLM route, unsupervised, semi-supervised, and reinforcement learning can be skimmed; self-supervised learning is directly relevant to language-model pretraining.
 
-These are useful breadth, but they are not prerequisites for the core LLM/RAG route:
+### Optional Supporting Topic
 
-- [Unsupervised learning](07-unsupervised-learning.md): clustering, dimensionality reduction, and anomaly detection.
-- [Semi-supervised learning](08-semi-supervised-learning.md): combining labeled examples with unlabeled data.
-- [Reinforcement learning](10-reinforcement-learning.md): agents, actions, rewards, and sequential decisions.
-- [Choosing a learning approach](11-choosing-a-learning-approach.md): compare paradigms and work through common problem choices.
-- [Images and responsible use](05-images-and-responsible-use.md): image tensors, CNNs, batch normalization, and model limits.
+- [Images and responsible use](22-images-and-responsible-use.md): image tensors, CNNs, batch normalization, and model limits.
 
 The longer reference material below remains available as a compact overview. Use the linked chapters for the fuller learning path and revision.
 
@@ -52,19 +53,21 @@ The examples use small synthetic datasets so they run without downloading data. 
 ```bash
 python3 -m pip install -r examples/requirements.txt
 python3 examples/01_training_and_evaluation.py
-python3 examples/02_unlabeled_learning.py
-python3 examples/03_q_learning.py
-python3 examples/06_rag_retrieval_demo.py
+python3 examples/02_text_classification.py
+python3 examples/03_unlabeled_learning.py
+python3 examples/04_q_learning.py
+python3 examples/07_rag_retrieval_demo.py
 ```
 
 | Script | Concepts demonstrated |
 | --- | --- |
 | [Training and evaluation](examples/01_training_and_evaluation.py) | Train/validation/test splits, threshold selection, confusion-matrix metrics, regression metrics, and model complexity |
-| [Unlabeled learning](examples/02_unlabeled_learning.py) | K-means, PCA, pseudo-labeling, and creating a self-supervised target from text |
-| [Q-learning](examples/03_q_learning.py) | States, actions, rewards, exploration, and a tabular Q-value update |
-| [Tokens and attention](examples/04_tokens_and_attention.py) | Token IDs, next-token input/target pairs, embeddings, causal masks, and attention tensor shapes |
-| [Tiny language model](examples/05_tiny_language_model.py) | Character tokens, next-token targets, causal attention, cross-entropy, optimizer steps, validation loss, and greedy generation |
-| [RAG retrieval demo](examples/06_rag_retrieval_demo.py) | Chunking, TF-IDF vector indexing, metadata access filtering, similarity ranking, and grounded prompt assembly |
+| [Text classification](examples/02_text_classification.py) | TF-IDF unigrams/bigrams, logistic regression, and per-class precision/recall/F1 |
+| [Unlabeled learning](examples/03_unlabeled_learning.py) | K-means, PCA, pseudo-labeling, and creating a self-supervised target from text |
+| [Q-learning](examples/04_q_learning.py) | States, actions, rewards, exploration, and a tabular Q-value update |
+| [Tokens and attention](examples/05_tokens_and_attention.py) | Token IDs, next-token input/target pairs, embeddings, causal masks, and attention tensor shapes |
+| [Tiny language model](examples/06_tiny_language_model.py) | Character tokens, next-token targets, causal attention, cross-entropy, optimizer steps, validation loss, and greedy generation |
+| [RAG retrieval demo](examples/07_rag_retrieval_demo.py) | Chunking, TF-IDF vector indexing, metadata access filtering, similarity ranking, and grounded prompt assembly |
 
 The examples are teaching demonstrations, not production templates. Synthetic scores do not establish that a method is suitable for real data.
 
@@ -74,8 +77,8 @@ The transformer mechanics example uses PyTorch separately from the scikit-learn 
 
 ```bash
 python3 -m pip install -r examples/llm-requirements.txt
-python3 examples/04_tokens_and_attention.py
-python3 examples/05_tiny_language_model.py
+python3 examples/05_tokens_and_attention.py
+python3 examples/06_tiny_language_model.py
 ```
 
 The attention script uses random weights to demonstrate token IDs and tensor shapes. The tiny-model script trains a small character-level model on built-in toy text; neither is an LLM or a substitute for large-scale pretraining.

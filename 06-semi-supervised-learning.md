@@ -4,7 +4,7 @@
 
 By the end, you should be able to explain why semi-supervised learning uses two kinds of examples, outline a common pseudo-labeling workflow, recognize when its assumptions may fail, and distinguish it from active learning and self-supervised learning.
 
-Companion code: [Unlabeled-learning examples](examples/02_unlabeled_learning.py).
+Companion code: [Unlabeled-learning examples](examples/03_unlabeled_learning.py).
 
 ## 1. The Practical Problem
 

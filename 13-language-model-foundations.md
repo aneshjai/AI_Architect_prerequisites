@@ -1,6 +1,6 @@
 # Language-Model Foundations: From Text to Tokens
 
-This chapter connects the neural networks you have studied to language models. Before a model can learn from text, the text must be represented as numbers in a consistent way.
+Building on [NLP foundations](12-nlp-foundations.md), this chapter moves from classic word-count features to the token IDs, embeddings, sequences, and next-token targets used by language models.
 
 ## 1. Why Text Needs Preparation
 
@@ -68,7 +68,7 @@ For example, from `the cat sat on`, training pairs include:
 
 A model predicts a probability distribution over the vocabulary. The training loss penalizes assigning low probability to the actual next token. At generation time, the model appends a chosen token to the context and predicts again.
 
-Long text is split into manageable training sequences. **Padding** can make sequences in a batch the same length; a **padding mask** tells the model which positions are filler and should be ignored. A causal language model also uses a **causal mask** so each position can only use earlier tokens. Attention masks are explored in [Attention and Transformers](13-attention-and-transformers.md).
+Long text is split into manageable training sequences. **Padding** can make sequences in a batch the same length; a **padding mask** tells the model which positions are filler and should be ignored. A causal language model also uses a **causal mask** so each position can only use earlier tokens. Attention masks are explored in [Attention and Transformers](14-attention-and-transformers.md).
 
 ### Common mistakes
 
